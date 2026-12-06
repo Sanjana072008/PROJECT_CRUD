@@ -25,9 +25,9 @@ To develop a Django-based CRUD web application using Bootstrap to perform Create
 
 # Student CRUD Application
 
-## Output
+## Final Output
 
-[Click here to view the Student CRUD Application](https://github.com/Sanjana072008/PROJECT_CRUD)
+![Student Management System](output.webp)
 
 ## Technologies Used
 
@@ -39,10 +39,11 @@ To develop a Django-based CRUD web application using Bootstrap to perform Create
 
 ## Features
 
-- Add Student
+- Create Student Records
 - View Student Records
 - Update Student Details
 - Delete Student Records
+- 
 
 ## RESULT
 
