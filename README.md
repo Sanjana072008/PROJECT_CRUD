@@ -23,7 +23,26 @@ To develop a Django-based CRUD web application using Bootstrap to perform Create
 
 ## OUTPUT
 
+# Student CRUD Application
 
+## Output
+
+[Click here to view the Student CRUD Application](https://github.com/Sanjana072008/PROJECT_CRUD)
+
+## Technologies Used
+
+- Python
+- Django
+- Bootstrap
+- HTML
+- SQLite
+
+## Features
+
+- Add Student
+- View Student Records
+- Update Student Details
+- Delete Student Records
 
 ## RESULT
 
